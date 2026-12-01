@@ -50,22 +50,19 @@ I build **AI products end to end**: the retrieval pipeline *and* the interface p
 
 ### 🤖 RV TechLearn — AIML Intern · Jun 2025 – Apr 2026
 
-**RAG & LLM**
+- **AI/ML Debugging:** Debugged and troubleshot issues across **10+ AI/ML projects**, working on code-level errors, model behavior and pipeline functionality.
+- **Personalized Recommendation System:** Developed a product recommendation system inspired by e-commerce platforms, using **TF-IDF and cosine similarity** to recommend related products based on item metadata. Incorporated user interactions into ranking and handled cold-start users with trending items.
+- **Legal RAG Chatbot:** Built a domain-focused RAG chatbot for Constitution-related queries, enabling users to ask questions in natural language and receive context-aware responses grounded in legal documents.
 
-- Built a RAG chatbot using embeddings and LLMs over **[DATA SOURCE, e.g. N documents / course material]**, achieving **[METRIC: accuracy / latency / users]**.
-- Implemented vector search pipelines using **[FAISS / Chroma / Pinecone — whichever you used]**, with **[chunking / retrieval strategy]**.
+**Tech Stack:** Python · Streamlit · TF-IDF · Cosine Similarity · FAISS · Hugging Face · Mistral · Chainlit
 
-**Classical ML**
-
-- Developed a behavior-based recommendation system on **[DATASET SIZE]** user interactions, improving **[METRIC]** by **[X%]**.
-- Ran feature engineering and hyperparameter tuning, moving **[MODEL]** from **[BASELINE]** to **[RESULT]**.
 
 ### 🌟 GSSoC 2026 — Open-Source Contributor
 
 - Ranked **#432 of 47,951** (top 1%) with **40 merged PRs across 21 repositories**.
 - Shipped React UI, frontend functionality and usability improvements in unfamiliar codebases, working through reviews and maintainer feedback.
-- Raised and discussed design-level issues, such as **webhook idempotency in [Kinetic](https://github.com/namish18/Kinetic)** (14-comment technical thread on preventing duplicate payout records).
-- **Notable PRs:** [LINK 1] · [LINK 2] · [LINK 3]
+- Identified and discussed technical issues in open-source projects, including webhook idempotency to prevent duplicate contribution records and payout proposals.
+- Collaborated across multiple repositories, adapting to different codebases, project conventions and maintainer requirements while delivering iterative improvements.
 
 ---
 
@@ -73,64 +70,56 @@ I build **AI products end to end**: the retrieval pipeline *and* the interface p
 
 ### 🛡️ VYUHA-AI
 
-**Vulnerability Yield Unified Hardening Assistant** · [MONTH YEAR] · *Hack4Humanity 2026 — 4th place*
+**Vulnerability Yield Unified Hardening Assistant**  *Hack4Humanity 2026 — 4th place*
 
 - AI-powered EDR platform that detects endpoint and Active Directory vulnerabilities, correlates them into attack paths, and suggests AI-assisted remediation.
-- **My role:** [WHAT YOU BUILT, e.g. frontend dashboard / attack-path view / RAG triage]. Built as a team of **[N]**.
+- **My role:** Integration & Development.
+-  Built as a team of 4 (Team404FOund)
 
-`TypeScript` `RAG` `Cybersecurity` `Attack Paths`
+Techstack: `TypeScript` `RAG` `Cybersecurity` `Attack Paths`
 
-[🔗 Repo](https://github.com/Akshu121796/VYUHA-AI) · [🌐 Demo — ADD LINK]
-
----
-
-### ♿ AccessHire
-
-**Smart Hiring Platform for Persons with Disabilities** · [MONTH YEAR]
-
-- Web app for PwD-focused hiring workflows with Firebase authentication and database integration.
-- [ADD: key features, e.g. accessible job search, employer dashboard, screen-reader support, number of screens/roles].
-
-`React` `Next.js` `Firebase` `Tailwind CSS`
-
-[🔗 Repo — ADD LINK] · [🌐 Demo — ADD LINK]
+[🔗 Repo](https://github.com/Akshu121796/VYUHA-AI) 
 
 ---
 
 ### 🩺 Vaidya-AI
 
-**AI Healthcare Platform** · [MONTH YEAR] · *VibeCraft Hackathon 2026 — 8th place*
+**AI Healthcare Platform** · *VibeCraft Hackathon 2026 — 8th place*
 
 - AI-powered platform focused on accessibility and patient-centric care.
-- [ADD: what it does for the user, which model/API, your role].
+- Built an AI-enabled healthcare platform focused on making healthcare support more accessible and patient-centric.
+- Contributed to frontend and backend integration, connecting platform components during a 24-hour hackathon.
 
-`[STACK]`
-
-[🔗 Repo — ADD LINK] · [🌐 Demo — ADD LINK]
+TechStack: Next.js · Fastify · Supabase · Telegram Bot API
 
 ---
 
 ### ⚛️ Quantum Learning Platform
 
-**Learn, build and simulate quantum circuits** · [MONTH YEAR]
+**Interactive Quantum Computing Education Platform** · October2026 
 
-- AI-powered learning platform for students and researchers: concepts, interactive circuit building and simulations.
-- Supports **Qiskit, PennyLane and Cirq** backends, with visualizations.
+- Built for SIH 2026 
+- Designed a platform to help students and researchers learn quantum computing through concepts, interactive circuit building and quantum simulations.
+- Integrated **Qiskit, PennyLane and Cirq** to support circuit execution across multiple quantum computing frameworks.
+- Added circuit visualizations to make quantum operations and simulation results easier to understand.
 
-`TypeScript` `Qiskit` `PennyLane` `Cirq`
+TechStack: `Python · FastAPI · Qiskit · Qiskit Aer · PennyLane · Cirq`
 
-[🔗 Repo](https://github.com/Akshu121796/Quantum-Learning-Platform) · [🌐 Demo — ADD LINK]
+
+
+[🔗 Repo](https://github.com/Akshu121796/Quantum-Learning-Platform) 
 
 ---
 
 ### 🔥 Gas & Fire Safety Monitor
 
-**IoT hazard detection system** · [MONTH YEAR] · *SAMVED Hackathon 2026 — Finalist*
+**IoT Hazard Detection System** · *Feb 2026* · **SAMVED Hackathon 2026 — Finalist**
 
-- ESP32-based safety monitoring using MQ-4 and MQ-135 gas sensors for real-time hazard detection.
-- [ADD: alerting method, e.g. SMS/GSM/dashboard, response time].
+- Interfaced **MQ-4 and MQ-135 gas sensors with ESP32** to monitor methane-related gas and air-quality changes through sensor readings.
+- Implemented continuous sensor data acquisition and threshold-based hazard detection to identify abnormal readings.
+- Processed sensor readings on the ESP32 to determine hazard status and support timely safety alerts.
 
-`ESP32` `C++` `IoT` `Sensors`
+Techstack: `ESP32 · Embedded C++ · MQ-4 · MQ-135 · Analog Sensors · Threshold-Based Detection · IoT`
 
 ---
 
@@ -154,7 +143,7 @@ I build **AI products end to end**: the retrieval pipeline *and* the interface p
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=Akshu121796&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Akshu121796&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img height="170" src="https://streak-stats.demolab.com?user=Akshu121796&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Akshu121796&theme=tokyo-night&hide_border=true" alt="Contribution graph" />
 
