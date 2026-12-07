@@ -17,6 +17,7 @@
 
 **B.Tech in Computer Engineering**  
 SIES Graduate School of Technology, Mumbai
+CGPA: 8.5
 
 ---
 
@@ -48,6 +49,7 @@ I build **AI products end to end**: the retrieval pipeline *and* the interface p
 | ✅ | AIML Intern | RV TechLearn | Jun 2025 – Apr 2026 |
 | 🟢 | Open-Source Contributor | GSSoC 2026 | 2026 |
 
+
 ### 🤖 RV TechLearn — AIML Intern · Jun 2025 – Apr 2026
 
 - **AI/ML Debugging:** Debugged and troubleshot issues across **10+ AI/ML projects**, working on code-level errors, model behavior and pipeline functionality.
@@ -55,7 +57,6 @@ I build **AI products end to end**: the retrieval pipeline *and* the interface p
 - **Legal RAG Chatbot:** Built a domain-focused RAG chatbot for Constitution-related queries, enabling users to ask questions in natural language and receive context-aware responses grounded in legal documents.
 
 **Tech Stack:** Python · Streamlit · TF-IDF · Cosine Similarity · FAISS · Hugging Face · Mistral · Chainlit
-
 
 ### 🌟 GSSoC 2026 — Open-Source Contributor
 
@@ -78,7 +79,7 @@ I build **AI products end to end**: the retrieval pipeline *and* the interface p
 
 Techstack: `TypeScript` `RAG` `Cybersecurity` `Attack Paths`
 
-[🔗 Repo](https://github.com/Akshu121796/VYUHA-AI) 
+[🔗 Repository](https://github.com/Akshu121796/VYUHA-AI) 
 
 ---
 
@@ -92,22 +93,21 @@ Techstack: `TypeScript` `RAG` `Cybersecurity` `Attack Paths`
 
 TechStack: Next.js · Fastify · Supabase · Telegram Bot API
 
+[🔗 Repository](https://github.com/Akshu121796/Vaidya-AI) 
+
 ---
 
 ### ⚛️ Quantum Learning Platform
 
-**Interactive Quantum Computing Education Platform** · October2026 
-
-- Built for SIH 2026 
+**Interactive Quantum Computing Education Platform** · *SIH - October 2026*
+ 
 - Designed a platform to help students and researchers learn quantum computing through concepts, interactive circuit building and quantum simulations.
 - Integrated **Qiskit, PennyLane and Cirq** to support circuit execution across multiple quantum computing frameworks.
 - Added circuit visualizations to make quantum operations and simulation results easier to understand.
 
 TechStack: `Python · FastAPI · Qiskit · Qiskit Aer · PennyLane · Cirq`
 
-
-
-[🔗 Repo](https://github.com/Akshu121796/Quantum-Learning-Platform) 
+[🔗 Repository](https://github.com/Akshu121796/Quantum-Learning-Platform) 
 
 ---
 
@@ -121,6 +121,8 @@ TechStack: `Python · FastAPI · Qiskit · Qiskit Aer · PennyLane · Cirq`
 
 Techstack: `ESP32 · Embedded C++ · MQ-4 · MQ-135 · Analog Sensors · Threshold-Based Detection · IoT`
 
+[🔗 Repository](https://github.com/Akshu121796/Codexa_AdminDashboard)
+
 ---
 
 ## 🛠️ Tech Stack
@@ -133,19 +135,18 @@ Techstack: `ESP32 · Embedded C++ · MQ-4 · MQ-135 · Analog Sensors · Thresho
 | **Databases** | Firebase · MongoDB · PostgreSQL · MySQL |
 | **Data & Tools** | Tableau · Matplotlib · Streamlit · Jupyter · Git · GitHub · Vercel |
 
-> Self-assessed from internship work, hackathon builds and open-source contributions, not a certification.
-
 ---
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Akshu121796&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img width="49%" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
+<img width="49%" src="https://streak-stats.demolab.com?user=Akshu121796&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<img height="170" src="https://streak-stats.demolab.com?user=Akshu121796&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Akshu121796&theme=tokyo-night&hide_border=true" alt="Contribution graph" />
+<img width="95%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Contribution graph" />
 
 </div>
 
@@ -158,7 +159,8 @@ Techstack: `ESP32 · Embedded C++ · MQ-4 · MQ-135 · Analog Sensors · Thresho
 | 🥇 Top 1% (#432 / 47,951) | GSSoC 2026 | 2026 |
 | 🏅 4th place | Hack4Humanity 2026 (IEEE Pune Section) | 2026 |
 | 🏅 8th place | VibeCraft Hackathon 2026 (VibeCriminals Community) | 2026 |
-| 🎯 Finalist | SAMVED Hackathon 2026 | 2026 |
+| 🎯 Finalist | SAMVED Smart Goverence Hackathon | 2026 |
+| ☁️ Top 100 Participants | Google Gen AI Study Jam | 2025 |
 
 ---
 
