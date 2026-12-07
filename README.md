@@ -91,7 +91,7 @@ Techstack: `TypeScript` `RAG` `Cybersecurity` `Attack Paths`
 - Built an AI-enabled healthcare platform focused on making healthcare support more accessible and patient-centric.
 - Contributed to frontend and backend integration, connecting platform components during a 24-hour hackathon.
 
-TechStack: Next.js · Fastify · Supabase · Telegram Bot API
+TechStack: `Next.js · Fastify · Supabase · Telegram Bot API`
 
 [🔗 Repository](https://github.com/Akshu121796/Vaidya-AI) 
 
@@ -145,7 +145,11 @@ Techstack: `ESP32 · Embedded C++ · MQ-4 · MQ-135 · Analog Sensors · Thresho
 <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Akshu121796&theme=tokyonight" alt="GitHub stats" />
 <br/><br/>
 
-<img width="95%" src="https://ghchart.rshah.org/2f81f7/Akshu121796" alt="Contribution graph" />
+<div align="center">
+  <img
+    src="https://ghchart.xqsit94.in/dark:default/Akshu121796" alt="GitHub Contribution Graph" width="95%"/>
+</div>
+
 
 </div>
 
