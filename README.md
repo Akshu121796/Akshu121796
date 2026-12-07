@@ -173,7 +173,8 @@ Techstack: `ESP32 · Embedded C++ · MQ-4 · MQ-135 · Analog Sensors · Thresho
 - **Machine Learning & Deep Learning VAC** — SIES GST · Semester 3
 - **Machine Learning VAC** — SIES GST · Semester 2
 
---
+---
+
 ## 🌱 Currently Learning
 
 I'm continuously exploring:
