@@ -141,12 +141,11 @@ Techstack: `ESP32 · Embedded C++ · MQ-4 · MQ-135 · Analog Sensors · Thresho
 
 <div align="center">
 
-<img width="49%" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
-<img width="49%" src="https://streak-stats.demolab.com?user=Akshu121796&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img height="170" src="https://streak-stats.demolab.com?user=Akshu121796&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Akshu121796&theme=tokyonight" alt="GitHub stats" />
+<br/><br/>
 
-<br/>
-
-<img width="95%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Contribution graph" />
+<img width="95%" src="https://ghchart.rshah.org/2f81f7/Akshu121796" alt="Contribution graph" />
 
 </div>
 
@@ -163,7 +162,14 @@ Techstack: `ESP32 · Embedded C++ · MQ-4 · MQ-135 · Analog Sensors · Thresho
 | ☁️ Top 100 Participants | Google Gen AI Study Jam | 2025 |
 
 ---
+## 📜 Certifications
 
+- **Introduction to Application of Artificial Intelligence to Robotics** — NPTEL, IIT Roorkee · 12 weeks
+- **Cybersecurity VAC: VAPT and Digital Forensics** — SIES GST . Semester 4
+- **Machine Learning & Deep Learning VAC** — SIES GST · Semester 3
+- **Machine Learning VAC** — SIES GST · Semester 2
+
+--
 ## 🌱 Currently Learning
 
 I'm continuously exploring:
